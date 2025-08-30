@@ -1,0 +1,41 @@
+# === Dependencies ===
+node_modules/
+server/node_modules/
+
+# === Build outputs ===
+dist/
+build/
+server/dist/
+server/build/
+
+# === Tool caches ===
+.vite/
+.cache/
+.parcel-cache/
+.eslintcache
+coverage/
+.nyc_output/
+
+# === Logs ===
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# === Env files (never commit secrets) ===
+.env
+.env.*.local
+server/.env
+server/.env.*.local
+
+# === Editor / OS cruft ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# === Hosting config (optional) ===
+.vercel/
+.netlify/
