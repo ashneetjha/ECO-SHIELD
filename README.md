@@ -21,7 +21,7 @@ Protecting communities with geo-intelligence: ECO-SHIELD helps citizens discover
 - **Backend (optional)** — Minimal Express + MongoDB API for plants/purchases if you want a real database.
 - **Secure Config** — `.env` for API keys; no secrets committed.
 
-> Frontend works standalone with a local `plantsData.json`. Backend is **optional**.
+> Frontend works standalone with a local `plantsData.json`. Backend is **optional** as of now
 
 ---
 
